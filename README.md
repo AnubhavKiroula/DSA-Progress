@@ -29,8 +29,8 @@ This repository tracks my Data Structures & Algorithms journey by syncing accept
 
 ```
 DSA-Progress/
-├── problems/
-│   ├── 0001-two-sum/
+|
+│---├── 0001-two-sum/
 │   │   ├── README.md              # Problem statement, constraints, examples
 │   │   └── 0001-two-sum.cpp       # Accepted solution
 │   ├── 0002-add-two-numbers/
