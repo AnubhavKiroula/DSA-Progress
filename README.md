@@ -69,6 +69,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0142-linked-list-cycle-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0219-contains-duplicate-ii) |
+| [0264-ugly-number-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0264-ugly-number-ii) |
 | [0389-find-the-difference](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -305,6 +306,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0204-count-primes](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0263-ugly-number) |
+| [0264-ugly-number-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0342-power-of-four) |
@@ -346,6 +348,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0032-longest-valid-parentheses](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0032-longest-valid-parentheses) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0152-maximum-product-subarray) |
+| [0264-ugly-number-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0264-ugly-number-ii) |
 | [0338-counting-bits](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -573,6 +576,7 @@ This project is licensed under the [MIT License](LICENSE).
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0264-ugly-number-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0451-sort-characters-by-frequency) |
 ## Tree
