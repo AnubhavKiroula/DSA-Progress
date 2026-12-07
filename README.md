@@ -122,6 +122,7 @@ This project is licensed under the [MIT License](LICENSE).
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0032-longest-valid-parentheses) |
+| [0038-count-and-say](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0043-multiply-strings) |
 | [0151-reverse-words-in-a-string](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0151-reverse-words-in-a-string) |
 | [0168-excel-sheet-column-title](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0168-excel-sheet-column-title) |
