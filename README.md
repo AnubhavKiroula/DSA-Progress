@@ -129,6 +129,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0171-excel-sheet-column-number](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0171-excel-sheet-column-number) |
 | [0389-find-the-difference](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0389-find-the-difference) |
 | [0412-fizz-buzz](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0451-sort-characters-by-frequency) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0678-valid-parenthesis-string](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0678-valid-parenthesis-string) |
@@ -426,6 +427,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0287-find-the-duplicate-number) |
+| [0443-string-compression](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0443-string-compression) |
 | [0633-sum-of-square-numbers](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0633-sum-of-square-numbers) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0876-middle-of-the-linked-list) |
