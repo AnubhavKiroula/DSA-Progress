@@ -181,6 +181,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0713-subarray-product-less-than-k](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0713-subarray-product-less-than-k) |
 | [0905-sort-array-by-parity](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0905-sort-array-by-parity) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1313-decompress-run-length-encoded-list](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1313-decompress-run-length-encoded-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1471-the-k-strongest-values-in-an-array](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1471-the-k-strongest-values-in-an-array) |
