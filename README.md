@@ -234,6 +234,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [3364-minimum-positive-sum-subarray](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3364-minimum-positive-sum-subarray) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3483-unique-3-digit-even-numbers) |
+| [3546-equal-sum-grid-partition-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3546-equal-sum-grid-partition-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3663-find-the-least-frequent-digit](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3663-find-the-least-frequent-digit) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -300,6 +301,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [2256-minimum-average-difference](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2256-minimum-average-difference) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3364-minimum-positive-sum-subarray) |
+| [3546-equal-sum-grid-partition-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3546-equal-sum-grid-partition-i) |
 | [3903-smallest-stable-index-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3904-smallest-stable-index-ii) |
 ## Math
@@ -350,6 +352,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2965-find-missing-and-repeated-values](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2965-find-missing-and-repeated-values) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3417-zigzag-grid-traversal-with-skip) |
+| [3546-equal-sum-grid-partition-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3546-equal-sum-grid-partition-i) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -549,6 +552,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [2367-number-of-arithmetic-triplets](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2367-number-of-arithmetic-triplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3483-unique-3-digit-even-numbers](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3483-unique-3-digit-even-numbers) |
+| [3546-equal-sum-grid-partition-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/3546-equal-sum-grid-partition-i) |
 ## Number Theory
 |  |
 | ------- |
