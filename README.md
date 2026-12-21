@@ -183,6 +183,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0697-degree-of-an-array](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0697-degree-of-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0713-subarray-product-less-than-k) |
 | [0905-sort-array-by-parity](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0905-sort-array-by-parity) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1313-decompress-run-length-encoded-list](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1313-decompress-run-length-encoded-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -377,6 +378,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0234-palindrome-linked-list](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0678-valid-parenthesis-string) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1598-crawler-log-folder](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
 |  |
@@ -485,6 +487,7 @@ This project is licensed under the [MIT License](LICENSE).
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0496-next-greater-element-i) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Brainteaser
 |  |
 | ------- |
@@ -628,6 +631,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0700-search-in-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -688,6 +692,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0700-search-in-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -699,6 +704,7 @@ This project is licensed under the [MIT License](LICENSE).
 | [0700-search-in-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AnubhavKiroula/DSA-Progress/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
