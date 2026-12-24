@@ -48,8 +48,8 @@ DSA-Progress/
 
 | Metric | Count |
 |---|---|
-| Total Problems Solved | 243 |
-| C++ Solutions | 242 |
+| Total Problems Solved | 268 |
+| C++ Solutions | 267 |
 | Python Solutions | 1 |
 | SQL Solutions | 0 |
 
